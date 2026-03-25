@@ -1,0 +1,117 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(82, 165, 165);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: white;
+    width: 60%;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+}
+
+/* ===== NAV ===== */
+nav {
+    background-color: white;
+    width: 50%;
+    margin: 0 auto 20px;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* ===== TITULOS ===== */
+h1 {
+    font-size: clamp(1.5rem, 2vw, 2.5rem);
+    margin: 0;
+    text-align: center;
+}
+
+.estiloTitle {
+    text-align: center;
+    margin: 10px 0;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    height: 50vh;
+    scroll-margin-top: 20px;
+}
+
+.estiloSection {
+    background-color: white;
+    width: 50%;
+    margin: 0 auto 20px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+    font-size: clamp(1rem, 1vw, 1.25rem);
+}
+
+/* ===== LISTA ===== */
+ul {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.section__item {
+    list-style-position: inside;
+}
+
+/* ===== RESPONSIVO ===== */
+.tituloMobile {
+    display: none;
+}
+
+.tituloWeb {
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .tituloWeb {
+        display: none;
+    }
+
+    .tituloMobile {
+        display: block;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
+
+@media (min-width: 601px) {
+    .tituloWeb {
+        display: block;
+    }
+
+    .tituloMobile {
+        display: none;
+    }
+
+    a {
+        font-size: clamp(0.6rem, 0.5vw, 1rem);
+        text-align: center;
+    }
+}
